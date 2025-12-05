@@ -1,0 +1,7 @@
+requests
+networkx
+PyGithub
+toml
+packaging
+python-dateutil
+scipy
